@@ -1,0 +1,6 @@
+{
+  "name": "Abdel KARIM — Biogéographe, Wikimédien & Formateur",
+  "description": "Portfolio institutionnel et scientifique d'Abdel KARIM (Chado07) : biogéographie, connaissance libre, formation Wikimedia, inclusion numérique et justice climatique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

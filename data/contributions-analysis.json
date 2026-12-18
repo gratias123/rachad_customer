@@ -1,0 +1,1688 @@
+{
+  "analyzedAt": "2026-12-18T06:36:48.339Z",
+  "sourceSyncedAt": "2026-12-18T06:36:21.139Z",
+  "username": "Chado07",
+  "totalGlobalEdits": 31452,
+  "activeWikisCount": 22,
+  "sampledContributionsCount": 31011,
+  "yearlyDistributionFromSample": [
+    {
+      "year": "2024",
+      "count": 18181
+    },
+    {
+      "year": "2025",
+      "count": 7530
+    },
+    {
+      "year": "2026",
+      "count": 5300
+    }
+  ],
+  "byWikiAndYear": {
+    "frwiki": {
+      "2024": 3486,
+      "2025": 2920,
+      "2026": 2617
+    },
+    "wikidatawiki": {
+      "2024": 8144,
+      "2025": 1565,
+      "2026": 1930
+    },
+    "commonswiki": {
+      "2024": 1248,
+      "2025": 933,
+      "2026": 362
+    },
+    "metawiki": {
+      "2024": 182,
+      "2025": 800,
+      "2026": 226
+    },
+    "fonwiki": {
+      "2024": 2734,
+      "2025": 372,
+      "2026": 13
+    },
+    "frwikiquote": {
+      "2024": 1742,
+      "2025": 893,
+      "2026": 152
+    },
+    "frwikinews": {
+      "2024": 645,
+      "2025": 47
+    }
+  },
+  "campaignHashtags": [
+    {
+      "hashtag": "#SheSaid",
+      "count": 379
+    },
+    {
+      "hashtag": "#AWA-ICJ",
+      "count": 263
+    },
+    {
+      "hashtag": "#100Wikidays",
+      "count": 117
+    },
+    {
+      "hashtag": "#ACW2024",
+      "count": 81
+    },
+    {
+      "hashtag": "#AWA-IJC",
+      "count": 55
+    },
+    {
+      "hashtag": "#She",
+      "count": 44
+    },
+    {
+      "hashtag": "#Shesaid",
+      "count": 38
+    },
+    {
+      "hashtag": "#Wiki",
+      "count": 37
+    },
+    {
+      "hashtag": "#Wikification",
+      "count": 36
+    },
+    {
+      "hashtag": "#WPWP",
+      "count": 31
+    },
+    {
+      "hashtag": "#AWA-DY",
+      "count": 26
+    },
+    {
+      "hashtag": "#ACW",
+      "count": 25
+    },
+    {
+      "hashtag": "#WPWPBJ",
+      "count": 23
+    },
+    {
+      "hashtag": "#AFRICA",
+      "count": 12
+    },
+    {
+      "hashtag": "#100",
+      "count": 10
+    },
+    {
+      "hashtag": "#WAIM2024InB",
+      "count": 10
+    },
+    {
+      "hashtag": "#WAIMinBenin",
+      "count": 10
+    },
+    {
+      "hashtag": "#ACW2024BENIN",
+      "count": 8
+    },
+    {
+      "hashtag": "#WAIM",
+      "count": 7
+    },
+    {
+      "hashtag": "#Wikiconcours2026",
+      "count": 6
+    }
+  ],
+  "createdArticlesFrCount": 347,
+  "createdArticlesFr": [
+    {
+      "title": "General Dynamics Land Systems",
+      "timestamp": "2026-12-16T11:13:22Z",
+      "comment": "Créé en traduisant la page « [[:en:Special:Redirect/revision/1390454556|General Dynamics Land Systems]] »",
+      "size": 7595
+    },
+    {
+      "title": "Najwa Koukouss",
+      "timestamp": "2026-12-09T13:50:12Z",
+      "comment": "Nouvelle création",
+      "size": 4108
+    },
+    {
+      "title": "Fatou Sow(femme politique)",
+      "timestamp": "2026-12-02T09:13:42Z",
+      "comment": "Chado07 a déplacé la page [[Fatou Sow(femme politique)]] vers [[Fatou Sow (femme politique)]] : Titre mal orthographié",
+      "size": 44
+    },
+    {
+      "title": "Les Shifters",
+      "timestamp": "2026-11-17T22:09:03Z",
+      "comment": "Nouvelle création",
+      "size": 5874
+    },
+    {
+      "title": "Stéfanie Requin Tremblay",
+      "timestamp": "2026-11-10T15:39:13Z",
+      "comment": "Chado07 a déplacé la page [[Stéfanie Requin Tremblay]] vers [[Stéfanie Tremblay]]",
+      "size": 35
+    },
+    {
+      "title": "Roxane Maranger",
+      "timestamp": "2026-11-06T09:40:53Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 8832
+    },
+    {
+      "title": "Michelle Garneau",
+      "timestamp": "2026-11-05T11:00:33Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 10335
+    },
+    {
+      "title": "Mireille Mathieu (scientifique)",
+      "timestamp": "2026-11-05T04:20:10Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 7171
+    },
+    {
+      "title": "Marc Bajénoff",
+      "timestamp": "2026-11-04T13:08:55Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 6851
+    },
+    {
+      "title": "Aber Kawas",
+      "timestamp": "2026-11-04T10:13:32Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 3534
+    },
+    {
+      "title": "Marc Robert (scientifique)",
+      "timestamp": "2026-11-03T14:48:41Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 8963
+    },
+    {
+      "title": "Emmanuel Dupoux",
+      "timestamp": "2026-11-02T23:19:26Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 8606
+    },
+    {
+      "title": "Srečko Brlek",
+      "timestamp": "2026-11-02T07:55:47Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 5905
+    },
+    {
+      "title": "Brice Bathellier",
+      "timestamp": "2026-10-31T23:36:41Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 9936
+    },
+    {
+      "title": "Nadia Bezad",
+      "timestamp": "2026-10-31T11:05:35Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 5633
+    },
+    {
+      "title": "Philippe Archambault",
+      "timestamp": "2026-10-30T18:59:13Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 8606
+    },
+    {
+      "title": "Beatrix Beisner",
+      "timestamp": "2026-10-29T05:42:11Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 7431
+    },
+    {
+      "title": "Stéphane Vachon",
+      "timestamp": "2026-10-28T13:23:59Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4850
+    },
+    {
+      "title": "Robin Yates",
+      "timestamp": "2026-10-27T17:18:57Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 7864
+    },
+    {
+      "title": "Jeannine Gabrielle Mbade",
+      "timestamp": "2026-10-26T17:10:43Z",
+      "comment": "Chado07 a déplacé la page [[Jeannine Gabrielle Mbade]] vers [[Mbade Jeanine Gabriel Ravoninahitriniarivo]] : Titre mal orthographié",
+      "size": 59
+    },
+    {
+      "title": "Laurier Turgeon",
+      "timestamp": "2026-10-26T16:05:17Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 6560
+    },
+    {
+      "title": "Maison russes",
+      "timestamp": "2026-10-25T00:16:58Z",
+      "comment": "Chado07 a déplacé la page [[Maison russes]] vers [[Maisons russes]]",
+      "size": 31
+    },
+    {
+      "title": "Maisons russes",
+      "timestamp": "2026-10-25T00:16:28Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 7513
+    },
+    {
+      "title": "Kiki Ramos",
+      "timestamp": "2026-10-24T10:06:32Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4590
+    },
+    {
+      "title": "Javier Esteban Escartín Guiral",
+      "timestamp": "2026-10-23T18:48:40Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 10288
+    },
+    {
+      "title": "Bénoît Agbaossi",
+      "timestamp": "2026-10-22T04:12:01Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 3687
+    },
+    {
+      "title": "Michael Le Bars",
+      "timestamp": "2026-10-21T09:45:54Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 9290
+    },
+    {
+      "title": "Morald Chibout",
+      "timestamp": "2026-10-19T22:17:50Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4922
+    },
+    {
+      "title": "Romain Koszul",
+      "timestamp": "2026-10-18T22:08:51Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 10544
+    },
+    {
+      "title": "Jérôme Rose",
+      "timestamp": "2026-10-18T10:07:07Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 11336
+    },
+    {
+      "title": "Hervé Piégay",
+      "timestamp": "2026-10-17T10:34:43Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 14171
+    },
+    {
+      "title": "Sébastien Manneville",
+      "timestamp": "2026-10-16T17:56:01Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 11501
+    },
+    {
+      "title": "Sophie Henrot-Versillé",
+      "timestamp": "2026-10-15T15:57:44Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 7248
+    },
+    {
+      "title": "Ilaria Ciofini",
+      "timestamp": "2026-10-14T17:59:15Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 8933
+    },
+    {
+      "title": "Nora Dempsey",
+      "timestamp": "2026-10-13T19:08:06Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 12586
+    },
+    {
+      "title": "Rosa María Martins da Cruz e Silva",
+      "timestamp": "2026-10-12T21:45:56Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 2778
+    },
+    {
+      "title": "Pierre Hansen",
+      "timestamp": "2026-10-11T21:56:24Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 7442
+    },
+    {
+      "title": "Mohamad Sawan",
+      "timestamp": "2026-10-10T23:02:09Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 10400
+    },
+    {
+      "title": "Carl-Éric Aubin",
+      "timestamp": "2026-10-09T22:37:47Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 8277
+    },
+    {
+      "title": "Basile Ahossi",
+      "timestamp": "2026-10-09T12:23:37Z",
+      "comment": "Chado07 a déplacé la page [[Basile Ahossi]] vers [[Léon Comlan Ahossi]] : Titre mal orthographié",
+      "size": 36
+    },
+    {
+      "title": "Gilles Comeau",
+      "timestamp": "2026-10-09T00:44:56Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 9269
+    },
+    {
+      "title": "Léon Comlan Ahossi",
+      "timestamp": "2026-10-08T04:48:37Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 5266
+    },
+    {
+      "title": "Angelo Tremblay",
+      "timestamp": "2026-10-06T23:42:00Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 8736
+    },
+    {
+      "title": "Mélissa Généreux",
+      "timestamp": "2026-10-06T13:48:28Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 7372
+    },
+    {
+      "title": "Marc Lucotte",
+      "timestamp": "2026-10-04T22:59:00Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 6782
+    },
+    {
+      "title": "Casimir Sossou",
+      "timestamp": "2026-10-04T12:33:28Z",
+      "comment": "#100 Wikidays nouvelle création",
+      "size": 4574
+    },
+    {
+      "title": "Observatoire de l'environnement nocturne",
+      "timestamp": "2026-10-03T16:50:55Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 5850
+    },
+    {
+      "title": "Simon-Narcisse Tomety",
+      "timestamp": "2026-10-03T07:09:41Z",
+      "comment": "#100 Wikidays nouvelle création",
+      "size": 5496
+    },
+    {
+      "title": "Marie Michelle Sahondrarimalala",
+      "timestamp": "2026-10-02T02:40:10Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 5674
+    },
+    {
+      "title": "Délonix Djiméco Kogblévi",
+      "timestamp": "2026-10-01T08:26:29Z",
+      "comment": "#100 Wikidays nouvelle création",
+      "size": 4370
+    },
+    {
+      "title": "Claude Balogoun",
+      "timestamp": "2026-09-30T07:32:24Z",
+      "comment": "#100 Wikidays nouvelle création",
+      "size": 5814
+    },
+    {
+      "title": "Dimitri Fagbohoun",
+      "timestamp": "2026-09-29T08:47:05Z",
+      "comment": "#100 Wikidays nouvelle création",
+      "size": 5933
+    },
+    {
+      "title": "Isabella Akyinbah Quakyi",
+      "timestamp": "2026-09-28T08:27:51Z",
+      "comment": "Nouvelle création #100Wikidays #Wikiconcours2026",
+      "size": 7567
+    },
+    {
+      "title": "Faouziath Sanoussi",
+      "timestamp": "2026-09-26T23:46:21Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 9105
+    },
+    {
+      "title": "Société mathématique de Côte d'Ivoire",
+      "timestamp": "2026-09-26T17:07:34Z",
+      "comment": "Nouvelle création #100Wikidays #Wikiconcours2026",
+      "size": 4124
+    },
+    {
+      "title": "Miss Mathématiques en Côte d'Ivoire",
+      "timestamp": "2026-09-26T02:03:37Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 13354
+    },
+    {
+      "title": "Claude Diebolt",
+      "timestamp": "2026-09-25T08:56:35Z",
+      "comment": "#100 Wikidays nouvelle création",
+      "size": 12069
+    },
+    {
+      "title": "Edith Hamel",
+      "timestamp": "2026-09-23T22:35:36Z",
+      "comment": "Chado07 a déplacé la page [[Edith Hamel]] vers [[Édith Hamel]] : Titre mal orthographié",
+      "size": 29
+    },
+    {
+      "title": "Édith Hamel",
+      "timestamp": "2026-09-23T22:32:09Z",
+      "comment": "Nouvelle création #100Wikidays #Wikiconcours2026",
+      "size": 8523
+    },
+    {
+      "title": "Marie-France Morin",
+      "timestamp": "2026-09-23T04:56:20Z",
+      "comment": "Nouvelle création #100Wikidays #Wikiconcours2026",
+      "size": 7431
+    },
+    {
+      "title": "Sylvana Côté",
+      "timestamp": "2026-09-22T03:47:08Z",
+      "comment": "Nouvelle création #100Wikidays #Wikiconcours2026",
+      "size": 10868
+    },
+    {
+      "title": "Sylvie Nadeau",
+      "timestamp": "2026-09-20T22:08:57Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 9805
+    },
+    {
+      "title": "Caroline Duchaine",
+      "timestamp": "2026-09-19T23:26:55Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 13231
+    },
+    {
+      "title": "Ane Aanesland",
+      "timestamp": "2026-09-18T23:24:54Z",
+      "comment": "Nouvelle création #100Wikidays #Wikiconcours2026",
+      "size": 12658
+    },
+    {
+      "title": "Patrice Hounsou-Guèdè",
+      "timestamp": "2026-09-17T22:36:57Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4809
+    },
+    {
+      "title": "André Fauchon",
+      "timestamp": "2026-09-17T09:56:52Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4692
+    },
+    {
+      "title": "Mélanie Lemire",
+      "timestamp": "2026-09-16T18:01:39Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 7046
+    },
+    {
+      "title": "Benoît Roman",
+      "timestamp": "2026-09-15T15:02:54Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 7671
+    },
+    {
+      "title": "Charles Sapin",
+      "timestamp": "2026-09-14T11:09:59Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 5798
+    },
+    {
+      "title": "Roger Gbégnonvi",
+      "timestamp": "2026-09-12T22:56:09Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 6861
+    },
+    {
+      "title": "Raouf Mama",
+      "timestamp": "2026-09-12T08:38:14Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 6466
+    },
+    {
+      "title": "Léon Bio Bigou",
+      "timestamp": "2026-09-11T02:22:54Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 9617
+    },
+    {
+      "title": "Assan Séïbou",
+      "timestamp": "2026-09-10T11:06:25Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 6948
+    },
+    {
+      "title": "Jonas Gbènamèto",
+      "timestamp": "2026-09-09T13:27:16Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4175
+    },
+    {
+      "title": "Justin Gbènamèto",
+      "timestamp": "2026-09-08T16:01:52Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4764
+    },
+    {
+      "title": "Charlemagne Honfo",
+      "timestamp": "2026-09-07T09:54:37Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4448
+    },
+    {
+      "title": "Andrey Klymchenko",
+      "timestamp": "2026-09-06T00:08:13Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 10312
+    },
+    {
+      "title": "Patrick Bas (scientifique)",
+      "timestamp": "2026-09-05T01:05:32Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 9551
+    },
+    {
+      "title": "Céline Amiez",
+      "timestamp": "2026-09-04T09:29:43Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 7030
+    },
+    {
+      "title": "Mélanie Auffan",
+      "timestamp": "2026-09-03T11:46:00Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 16896
+    },
+    {
+      "title": "Alice Mélevi Dadegnon",
+      "timestamp": "2026-09-02T15:41:06Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 3269
+    },
+    {
+      "title": "Rania Kissi",
+      "timestamp": "2026-09-01T03:19:45Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4745
+    },
+    {
+      "title": "Sidy Souleymane Ndiaye",
+      "timestamp": "2026-08-31T16:02:17Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 5126
+    },
+    {
+      "title": "Elsa Ayo Bivigou",
+      "timestamp": "2026-08-31T11:38:14Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 5431
+    },
+    {
+      "title": "Haut-Commissariat à la prévention de la corruption",
+      "timestamp": "2026-08-30T13:45:03Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4957
+    },
+    {
+      "title": "Manzor Mob",
+      "timestamp": "2026-08-30T11:58:27Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 5839
+    },
+    {
+      "title": "Centre international de formation des avocats francophones",
+      "timestamp": "2026-08-29T10:50:25Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4979
+    },
+    {
+      "title": "Jacques Migan",
+      "timestamp": "2026-08-29T09:06:07Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4165
+    },
+    {
+      "title": "Eddie Wu",
+      "timestamp": "2026-08-28T20:36:46Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4774
+    },
+    {
+      "title": "École normale supérieure de Libreville",
+      "timestamp": "2026-08-28T11:05:51Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4555
+    },
+    {
+      "title": "Armande Longo",
+      "timestamp": "2026-08-28T00:04:23Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 5276
+    },
+    {
+      "title": "Ministère de la Femme, de la Famille et de la Protection de l’enfance",
+      "timestamp": "2026-08-27T18:51:55Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 5836
+    },
+    {
+      "title": "Meko Prod",
+      "timestamp": "2026-08-27T14:56:48Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 3545
+    },
+    {
+      "title": "Tôgbè Yéton",
+      "timestamp": "2026-08-27T00:04:31Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 8773
+    },
+    {
+      "title": "First King",
+      "timestamp": "2026-08-26T19:27:58Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4503
+    },
+    {
+      "title": "Cristina Toninelli",
+      "timestamp": "2026-08-25T21:52:53Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 5101
+    },
+    {
+      "title": "Kirsty Brown",
+      "timestamp": "2026-08-25T05:20:31Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4484
+    },
+    {
+      "title": "Ministère de l’Économie numérique, de la Digitalisation et de l'Innovation",
+      "timestamp": "2026-08-24T18:42:05Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 5070
+    },
+    {
+      "title": "Ministère de l'Enseignement supérieur et de la Recherche scientifique (Gabon)",
+      "timestamp": "2026-08-24T02:18:35Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 2394
+    },
+    {
+      "title": "Hervé Ndoume Essingone",
+      "timestamp": "2026-08-23T15:55:47Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4385
+    },
+    {
+      "title": "Marcelle Ibinga",
+      "timestamp": "2026-08-23T12:18:29Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 6533
+    },
+    {
+      "title": "Capi Dougbè",
+      "timestamp": "2026-08-22T20:15:40Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 5030
+    },
+    {
+      "title": "Francis Clifford Smith",
+      "timestamp": "2026-08-22T12:58:05Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 6025
+    },
+    {
+      "title": "Algassimou Diallo",
+      "timestamp": "2026-08-21T15:51:41Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 5621
+    },
+    {
+      "title": "Albertine Maganga",
+      "timestamp": "2026-08-21T02:14:09Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4310
+    },
+    {
+      "title": "Chantal Myboto",
+      "timestamp": "2026-08-20T20:51:53Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4631
+    },
+    {
+      "title": "Justine Judith Lekogo",
+      "timestamp": "2026-08-20T14:07:21Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4730
+    },
+    {
+      "title": "Emmanuelle Bayer",
+      "timestamp": "2026-08-19T19:52:02Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4006
+    },
+    {
+      "title": "Laeticia Mampaka",
+      "timestamp": "2026-08-18T15:58:14Z",
+      "comment": "Chado07 a déplacé la page [[Laeticia Mampaka]] vers [[Laetitia Mampaka]] : Titre mal orthographié",
+      "size": 33
+    },
+    {
+      "title": "Laetitia Mampaka",
+      "timestamp": "2026-08-18T15:56:48Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4823
+    },
+    {
+      "title": "Régine Komokoli",
+      "timestamp": "2026-08-18T04:08:36Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 11349
+    },
+    {
+      "title": "Gloriana Nahum",
+      "timestamp": "2026-08-17T04:31:05Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 6053
+    },
+    {
+      "title": "Prosper Gandaho",
+      "timestamp": "2026-08-17T01:49:06Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 6238
+    },
+    {
+      "title": "WP Babajèjè",
+      "timestamp": "2026-08-16T01:44:09Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 6458
+    },
+    {
+      "title": "Bertrand Sogbossi Bocco",
+      "timestamp": "2026-08-15T11:35:42Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 5577
+    },
+    {
+      "title": "Albert Ezin Badou",
+      "timestamp": "2026-08-14T08:00:15Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4208
+    },
+    {
+      "title": "Stéphanie Baulac",
+      "timestamp": "2026-08-13T01:26:09Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 5287
+    },
+    {
+      "title": "Cécile Ahoumènou",
+      "timestamp": "2026-08-12T00:00:13Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4582
+    },
+    {
+      "title": "Youssef Tazi (alpiniste)",
+      "timestamp": "2026-08-11T05:10:55Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 5026
+    },
+    {
+      "title": "Florence Bretelle",
+      "timestamp": "2026-08-10T02:01:42Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4664
+    },
+    {
+      "title": "Adinon Le Nerveux",
+      "timestamp": "2026-08-09T12:26:45Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 6300
+    },
+    {
+      "title": "Maa Bio",
+      "timestamp": "2026-08-09T00:02:08Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 11239
+    },
+    {
+      "title": "Morgane Herculano",
+      "timestamp": "2026-08-08T00:52:56Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4878
+    },
+    {
+      "title": "Alexandre Isaie Helwani",
+      "timestamp": "2026-08-07T01:15:49Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 3292
+    },
+    {
+      "title": "Stéphanie Montcho",
+      "timestamp": "2026-08-06T00:27:07Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4409
+    },
+    {
+      "title": "Allan Nascimento",
+      "timestamp": "2026-08-05T03:48:32Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 5456
+    },
+    {
+      "title": "Koffo Doga Séverin",
+      "timestamp": "2026-08-04T05:14:55Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4806
+    },
+    {
+      "title": "Félix Akiyo",
+      "timestamp": "2026-08-02T23:35:25Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 3564
+    },
+    {
+      "title": "Thanguy Agoï",
+      "timestamp": "2026-08-01T23:59:47Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4491
+    },
+    {
+      "title": "Kevin Lamour",
+      "timestamp": "2026-08-01T06:58:02Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 5515
+    },
+    {
+      "title": "Razaki Amouda-Issifou",
+      "timestamp": "2026-07-31T11:40:28Z",
+      "comment": "Chado07 a déplacé la page [[Razaki Amouda-Issifou]] vers [[Razack Amouda Issifou]] : Titre mal orthographié",
+      "size": 38
+    },
+    {
+      "title": "Razack Amouda Issifou",
+      "timestamp": "2026-07-31T11:31:56Z",
+      "comment": "Nouvelle création #100Wikidays",
+      "size": 4948
+    },
+    {
+      "title": "Raïmi Amadou",
+      "timestamp": "2026-07-30T19:40:29Z",
+      "comment": "Nouvelle création",
+      "size": 4820
+    },
+    {
+      "title": "Forêt classée de la Niégré",
+      "timestamp": "2026-07-28T14:45:38Z",
+      "comment": "Chado07 a déplacé la page [[Forêt classée de la Niégré]] vers [[Forêt classée de Niégré]] : Titre mal orthographié",
+      "size": 44
+    },
+    {
+      "title": "Émilie Tibouté",
+      "timestamp": "2026-06-25T15:41:20Z",
+      "comment": "Nouvelle création",
+      "size": 4900
+    },
+    {
+      "title": "Degaule Panda",
+      "timestamp": "2026-06-10T15:53:32Z",
+      "comment": "Création",
+      "size": 3603
+    },
+    {
+      "title": "Cécile Münch-Alligné",
+      "timestamp": "2026-06-05T19:16:03Z",
+      "comment": "Nouvelle création",
+      "size": 4058
+    },
+    {
+      "title": "Stephanie Pincetl",
+      "timestamp": "2026-06-04T19:51:33Z",
+      "comment": "Créé en traduisant la page « [[:en:Special:Redirect/revision/1357297206|Stephanie Pincetl]] »",
+      "size": 6716
+    },
+    {
+      "title": "Maryam Saeedifard",
+      "timestamp": "2026-06-03T20:48:13Z",
+      "comment": "Créé en traduisant la page « [[:en:Special:Redirect/revision/1329912797|Maryam Saeedifard]] »",
+      "size": 1801
+    },
+    {
+      "title": "Fiacre Vidjingninou",
+      "timestamp": "2026-05-29T07:24:21Z",
+      "comment": "Nouvelle page : {{Infobox Biographie2}}  '''Yénoukounmè Fiacre Vidjingninou''', est un journaliste et analyste béninois, spécialiste en sociologie militaire et développement. Il est un ancien correspondant des médias Agence France-Presse, France 24, Jeune Afrique et de Radio Nederland. Le {{Date|28 mai 2026}}, il est désigné directeur de la communication de la Présidence du Bénin.  == Biographie ==  === Origines et formation === En décembre 2023, il obtient son doctorat en socio...",
+      "size": 3315
+    },
+    {
+      "title": "Nicolas Yénoussi",
+      "timestamp": "2026-05-28T16:00:30Z",
+      "comment": "Nouvelle création",
+      "size": 4528
+    },
+    {
+      "title": "Djibril Mama Cissé Moussa",
+      "timestamp": "2026-05-28T13:55:14Z",
+      "comment": "Chado07 a déplacé la page [[Djibril Mama Cissé Moussa]] vers [[Djibril Mama Cissé]]",
+      "size": 36
+    },
+    {
+      "title": "Gildas Agonkan",
+      "timestamp": "2026-05-27T12:37:07Z",
+      "comment": "Nouvelle création",
+      "size": 3679
+    },
+    {
+      "title": "Yassine Latoundji",
+      "timestamp": "2026-05-26T05:56:21Z",
+      "comment": "Nouvelle création",
+      "size": 2304
+    },
+    {
+      "title": "Awaou Baco",
+      "timestamp": "2026-05-26T01:45:14Z",
+      "comment": "Nouvelle création",
+      "size": 2773
+    },
+    {
+      "title": "Corinne Amori Brunet",
+      "timestamp": "2026-05-25T02:14:51Z",
+      "comment": "Nouvelle création",
+      "size": 3873
+    },
+    {
+      "title": "Romaine Gandonou",
+      "timestamp": "2026-05-10T22:45:22Z",
+      "comment": "Créé en traduisant la page « [[:en:Special:Redirect/revision/1353503661|Romaine Gandonou]] »",
+      "size": 4956
+    },
+    {
+      "title": "Palme Cardinal Gantin",
+      "timestamp": "2026-05-07T20:25:55Z",
+      "comment": "Nouvelle création #AWA-DY",
+      "size": 4177
+    },
+    {
+      "title": "Placide Clédjo",
+      "timestamp": "2026-05-06T13:44:48Z",
+      "comment": "Nouvelle création #AWA-DY",
+      "size": 5686
+    },
+    {
+      "title": "Le Réseau des Femmes pour la Paix au Niger",
+      "timestamp": "2026-04-04T11:27:52Z",
+      "comment": "Chado07 a déplacé la page [[Le Réseau des Femmes pour la Paix au Niger]] vers [[Réseau des Femmes pour la Paix au Niger]] : Titre mal orthographié",
+      "size": 57
+    }
+  ],
+  "createdArticlesFonCount": 722,
+  "createdArticlesFon": [
+    {
+      "title": "CEG Djassin",
+      "timestamp": "2026-06-04T22:51:46Z",
+      "comment": "Page créée avec « '''CEG Djassin''' nyi azɔmɛxwé linsinmɛ tɔn ɖokpó ɖo [[Xɔgbonu]]. Azɔmɛxwé axɔsu tɔn wɛ‚ b'ɛ azɔmɛvi linsinmɛ tɔn lɛ nɔ klpɔn wema kpaaa ɖo fìnɛ.  == Tǎn tɔn ==  == Dodo tɔn == »",
+      "size": 207
+    },
+    {
+      "title": "Ouèrè-Bani",
+      "timestamp": "2026-06-04T22:35:52Z",
+      "comment": "Page créée avec « {{Gletoxo |tinmɛ yɛ ɔ tɔn= |tovi nabi é ɖo e=|tokpɔnlavi é mɛ é ɖé e=Gogounou |tokpɔnla é mɛ é ɖé e=Gogounou |tokpɔn é mɛ é ɖé e=Alibori|to é mɛ é ɖé e=Benɛɛto |nyikɔ=Gogounou (gletoxo)}}  '''Ouèrè-Bani''' nyi gletoxo ɖokpo nǔ tokpɔnlavi [[Gɔgunu|Gogounou]] tɔn ɖo tokpɔnla Gogounou tɔn mɛ ɖo tokpɔn Alibori tɔn mɛ ɖo Benɛ. »",
+      "size": 372
+    },
+    {
+      "title": "ATOE",
+      "timestamp": "2025-12-23T13:51:07Z",
+      "comment": "Chado07 a déplacé la page [[ATOE]] vers [[Atoe]]",
+      "size": 21
+    },
+    {
+      "title": "Razaki Amouda Issifou",
+      "timestamp": "2025-12-21T14:22:59Z",
+      "comment": "Nu yoyo",
+      "size": 1185
+    },
+    {
+      "title": "Italitò",
+      "timestamp": "2025-09-24T07:41:37Z",
+      "comment": "Page créée avec « {{To|nyikɔ=Italito|asia=Flag of Italy.svg|ɖiɖé to tɔn=Emblem of Italy.svg|yɛ=EU-Italy.svg|toxo nukundéjí tɔn=Rome|ga ɖiɖi tɔn=302 073 km2|tovi=58 989 749  (2024)|togán tɔn=Giorgia Meloni}}  '''Italitò'''  nyí tò ɖé ɖo tofɔligbé [[Europe|Elɔpu]] tɔn. E ɖo dogbó ayikungban tɔn lɛ kpodo [[Flansétò|Flanseto]], Suisse, Autriche kpodo Slovénito kpo, bo lɛ ɖo dogbó xomɛ tɔn lɛ kpodo San Marino kpodo [[Hlɔma|Vatican]] kpo.  Italie w... »",
+      "size": 1208
+    },
+    {
+      "title": "Sébastien Lecornu",
+      "timestamp": "2025-09-13T16:33:12Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1890
+    },
+    {
+      "title": "Kwame Nkrumah Ancien président du Ghana",
+      "timestamp": "2025-09-12T06:02:14Z",
+      "comment": "Chado07 a déplacé la page [[Kwame Nkrumah Ancien président du Ghana]] vers [[Kwame Nkrumah]]",
+      "size": 30
+    },
+    {
+      "title": "Lucrecia Paim",
+      "timestamp": "2025-09-11T04:37:46Z",
+      "comment": "Chado07 a déplacé la page [[Lucrecia Paim]] vers [[Lucrécia Paim]]",
+      "size": 31
+    },
+    {
+      "title": "Edward Omane Boamah",
+      "timestamp": "2025-09-05T12:26:58Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1754
+    },
+    {
+      "title": "Giorgio Armani",
+      "timestamp": "2025-09-05T10:10:12Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1106
+    },
+    {
+      "title": "Luisa Rogério",
+      "timestamp": "2025-09-03T16:26:12Z",
+      "comment": "Chado07 a déplacé la page [[Luisa Rogério]] vers [[Luísa Rogério]]",
+      "size": 32
+    },
+    {
+      "title": "Allounkoui",
+      "timestamp": "2025-09-03T10:32:19Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1419
+    },
+    {
+      "title": "Tchicomey",
+      "timestamp": "2025-09-03T10:11:52Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1409
+    },
+    {
+      "title": "Kpodji",
+      "timestamp": "2025-09-03T10:01:54Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1342
+    },
+    {
+      "title": "Guy Mitokpè",
+      "timestamp": "2025-09-03T09:37:51Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1163
+    },
+    {
+      "title": "Francis Mensah",
+      "timestamp": "2025-09-02T14:03:05Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1009
+    },
+    {
+      "title": "Joseph Kasa-Vubu",
+      "timestamp": "2025-08-27T09:45:57Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1143
+    },
+    {
+      "title": "Religion au Bénin",
+      "timestamp": "2025-08-25T15:23:13Z",
+      "comment": "Chado07 a déplacé la page [[Religion au Bénin]] vers [[Sinsɛn ɖò Benɛɛ]]",
+      "size": 37
+    },
+    {
+      "title": "Cristiano Ronaldo",
+      "timestamp": "2025-08-25T07:15:58Z",
+      "comment": "Nu yɔyɔ",
+      "size": 840
+    },
+    {
+      "title": "Jean Dos Santos",
+      "timestamp": "2025-08-25T06:37:36Z",
+      "comment": "Chado07 a déplacé la page [[Jean Dos Santos]] vers [[Jean Do Santos]]",
+      "size": 31
+    },
+    {
+      "title": "Jean Do Santos",
+      "timestamp": "2025-08-25T06:33:40Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1033
+    },
+    {
+      "title": "Marie Curie",
+      "timestamp": "2025-08-23T16:31:42Z",
+      "comment": "Nu yoyo",
+      "size": 410
+    },
+    {
+      "title": "Master KG",
+      "timestamp": "2025-08-22T18:56:29Z",
+      "comment": "Nu yɔyɔ",
+      "size": 799
+    },
+    {
+      "title": "Fat B",
+      "timestamp": "2025-08-22T07:02:50Z",
+      "comment": "Nu yɔyɔ",
+      "size": 417
+    },
+    {
+      "title": "First King",
+      "timestamp": "2025-08-21T07:48:46Z",
+      "comment": "Nu yɔyɔ",
+      "size": 967
+    },
+    {
+      "title": "KS Bloom",
+      "timestamp": "2025-08-20T20:19:27Z",
+      "comment": "Nu yɔyɔ",
+      "size": 879
+    },
+    {
+      "title": "Neile Alina 'Mantoa Fanana",
+      "timestamp": "2025-08-18T17:17:33Z",
+      "comment": "Chado07 a déplacé la page [[Neile Alina 'Mantoa Fanana]] vers [['Neile Alina 'Mantoa Fanana]]",
+      "size": 44
+    },
+    {
+      "title": "Dorothée yevide",
+      "timestamp": "2025-08-18T17:05:07Z",
+      "comment": "Chado07 a déplacé la page [[Dorothée yevide]] vers [[Dorothée Yévidé]]",
+      "size": 35
+    },
+    {
+      "title": "Anna'Matlelima Hlakele",
+      "timestamp": "2025-08-18T16:59:10Z",
+      "comment": "Chado07 a déplacé la page [[Anna'Matlelima Hlakele]] vers [[Anna'Matlelima Hlalele]]",
+      "size": 39
+    },
+    {
+      "title": "Luisa rogerio",
+      "timestamp": "2025-08-18T16:42:45Z",
+      "comment": "Chado07 a déplacé la page [[Luisa rogerio]] vers [[Luisa Rogério]]",
+      "size": 31
+    },
+    {
+      "title": "Tofɔligbe Afrikatò",
+      "timestamp": "2025-08-12T19:04:28Z",
+      "comment": "Nu yɔyɔ",
+      "size": 752
+    },
+    {
+      "title": "Ayakha Melithafa",
+      "timestamp": "2025-08-12T11:12:00Z",
+      "comment": "nu yoyo #AWA-ICJ",
+      "size": 1555
+    },
+    {
+      "title": "Bɛeverly Palesa Ditsie",
+      "timestamp": "2025-07-13T13:53:31Z",
+      "comment": "Chado07 a déplacé la page [[Bɛeverly Palesa Ditsie]] vers [[Beverley Palesa Ditsie]]",
+      "size": 39
+    },
+    {
+      "title": "Angela Aquereburu",
+      "timestamp": "2025-05-21T12:50:11Z",
+      "comment": "Créé en traduisant la page « [[:fr:Special:Redirect/revision/224222546|Angela Aquereburu]] »",
+      "size": 1082
+    },
+    {
+      "title": "Rebecca Cheptegei",
+      "timestamp": "2025-04-08T10:51:40Z",
+      "comment": "Nu yɔyɔ",
+      "size": 880
+    },
+    {
+      "title": "Marima Bâ",
+      "timestamp": "2025-03-15T13:31:05Z",
+      "comment": "Chado07 a déplacé la page [[Marima Bâ]] vers [[Mariama Bâ]]",
+      "size": 28
+    },
+    {
+      "title": "Annie Ernaux",
+      "timestamp": "2025-03-15T00:59:05Z",
+      "comment": "Nu yɔyɔ",
+      "size": 655
+    },
+    {
+      "title": "Mariama Bâ",
+      "timestamp": "2025-03-14T23:59:52Z",
+      "comment": "Créé en traduisant la page « [[:fr:Special:Redirect/revision/223478892|Mariama Bâ]] »",
+      "size": 1394
+    },
+    {
+      "title": "François (yɛhwenɔxɔsu)",
+      "timestamp": "2025-03-10T08:28:49Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1470
+    },
+    {
+      "title": "Gnassingbé Eyadéma",
+      "timestamp": "2025-02-28T14:29:06Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1891
+    },
+    {
+      "title": "Faure Gnassingbé",
+      "timestamp": "2025-02-26T10:17:56Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1754
+    },
+    {
+      "title": "Olushegun Bakari",
+      "timestamp": "2025-02-25T09:13:38Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1562
+    },
+    {
+      "title": "Kouaro Yve Chabi",
+      "timestamp": "2025-02-21T09:50:59Z",
+      "comment": "Chado07 a déplacé la page [[Kouaro Yve Chabi]] vers [[Kouaro Yves Chabi]] : Titre mal orthographié",
+      "size": 34
+    },
+    {
+      "title": "Kouaro Yves Chabi",
+      "timestamp": "2025-02-21T09:44:51Z",
+      "comment": "Créé en traduisant la page « [[:fr:Special:Redirect/revision/223214230|Kouaro Yves Chabi]] »",
+      "size": 960
+    },
+    {
+      "title": "Davido",
+      "timestamp": "2024-12-29T11:04:38Z",
+      "comment": "Nu yɔyɔ",
+      "size": 799
+    },
+    {
+      "title": "Alanwadan",
+      "timestamp": "2024-12-29T10:36:01Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1421
+    },
+    {
+      "title": "Agbanta",
+      "timestamp": "2024-12-29T10:30:29Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1417
+    },
+    {
+      "title": "Togbohunso",
+      "timestamp": "2024-12-29T10:21:54Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1429
+    },
+    {
+      "title": "Koɖékpémɛ",
+      "timestamp": "2024-12-29T10:06:52Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1441
+    },
+    {
+      "title": "Hunhwɛ",
+      "timestamp": "2024-12-29T10:01:48Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1417
+    },
+    {
+      "title": "Aligbo",
+      "timestamp": "2024-12-29T09:57:41Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1044
+    },
+    {
+      "title": "Afio",
+      "timestamp": "2024-12-29T00:54:53Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1404
+    },
+    {
+      "title": "Tovɛ",
+      "timestamp": "2024-12-29T00:48:09Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1443
+    },
+    {
+      "title": "Mɔnotokpa",
+      "timestamp": "2024-12-29T00:42:34Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1468
+    },
+    {
+      "title": "Ké",
+      "timestamp": "2024-12-29T00:33:36Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1419
+    },
+    {
+      "title": "Dokomɛ",
+      "timestamp": "2024-12-29T00:29:25Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1431
+    },
+    {
+      "title": "Dogla",
+      "timestamp": "2024-12-29T00:25:57Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1427
+    },
+    {
+      "title": "Dangbo Hɔnmɛ",
+      "timestamp": "2024-12-29T00:20:52Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1087
+    },
+    {
+      "title": "Dangbo (gletoxo)",
+      "timestamp": "2024-12-28T22:28:27Z",
+      "comment": "Nu yɔyɔ",
+      "size": 1483
+    },
+    {
+      "title": "Dangbo (tokpɔnlavi)",
+      "timestamp": "2024-12-28T22:17:23Z",
+      "comment": "Nu yɔyɔ",
+      "size": 745
+    }
+  ],
+  "notableMainspaceEdits": [
+    {
+      "wiki": "frwiki",
+      "title": "General Dynamics Land Systems",
+      "timestamp": "2026-12-16T11:13:22Z",
+      "sizediff": 7595,
+      "comment": "Créé en traduisant la page « [[:en:Special:Redirect/revision/1390454556|General Dynamics Land Systems]] »"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Najwa Koukouss",
+      "timestamp": "2026-12-09T13:50:12Z",
+      "sizediff": 4108,
+      "comment": "Nouvelle création"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Les Shifters",
+      "timestamp": "2026-11-17T22:09:03Z",
+      "sizediff": 5874,
+      "comment": "Nouvelle création"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Stéfanie Tremblay",
+      "timestamp": "2026-11-10T15:38:17Z",
+      "sizediff": -2489,
+      "comment": "Relecture  partielle"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Roxane Maranger",
+      "timestamp": "2026-11-06T09:40:53Z",
+      "sizediff": 8832,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Michelle Garneau",
+      "timestamp": "2026-11-05T11:00:33Z",
+      "sizediff": 10335,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Mireille Mathieu (scientifique)",
+      "timestamp": "2026-11-05T04:20:10Z",
+      "sizediff": 7171,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Marc Bajénoff",
+      "timestamp": "2026-11-04T13:08:55Z",
+      "sizediff": 6851,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Aber Kawas",
+      "timestamp": "2026-11-04T10:13:32Z",
+      "sizediff": 3534,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Marc Robert (scientifique)",
+      "timestamp": "2026-11-03T14:48:41Z",
+      "sizediff": 8963,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Emmanuel Dupoux",
+      "timestamp": "2026-11-02T23:19:26Z",
+      "sizediff": 8606,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Srečko Brlek",
+      "timestamp": "2026-11-02T07:55:47Z",
+      "sizediff": 5905,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Brice Bathellier",
+      "timestamp": "2026-10-31T23:36:41Z",
+      "sizediff": 9936,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Nadia Bezad",
+      "timestamp": "2026-10-31T11:05:35Z",
+      "sizediff": 5633,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Philippe Archambault",
+      "timestamp": "2026-10-30T18:59:13Z",
+      "sizediff": 8606,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Beatrix Beisner",
+      "timestamp": "2026-10-29T05:42:11Z",
+      "sizediff": 7431,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Stéphane Vachon",
+      "timestamp": "2026-10-28T13:23:59Z",
+      "sizediff": 4850,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Robin Yates",
+      "timestamp": "2026-10-27T17:18:57Z",
+      "sizediff": 7864,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Laurier Turgeon",
+      "timestamp": "2026-10-26T16:05:17Z",
+      "sizediff": 6560,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Maisons russes",
+      "timestamp": "2026-10-25T00:16:28Z",
+      "sizediff": 7513,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Kiki Ramos",
+      "timestamp": "2026-10-24T10:06:32Z",
+      "sizediff": 4590,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Javier Esteban Escartín Guiral",
+      "timestamp": "2026-10-23T18:48:40Z",
+      "sizediff": 10288,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Bénoît Agbaossi",
+      "timestamp": "2026-10-22T04:12:01Z",
+      "sizediff": 3687,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Michael Le Bars",
+      "timestamp": "2026-10-21T09:45:54Z",
+      "sizediff": 9290,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Morald Chibout",
+      "timestamp": "2026-10-19T22:17:50Z",
+      "sizediff": 4922,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Romain Koszul",
+      "timestamp": "2026-10-18T22:08:51Z",
+      "sizediff": 10544,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Jérôme Rose",
+      "timestamp": "2026-10-18T10:07:07Z",
+      "sizediff": 11336,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Hervé Piégay",
+      "timestamp": "2026-10-17T10:34:43Z",
+      "sizediff": 14171,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Sébastien Manneville",
+      "timestamp": "2026-10-16T17:56:01Z",
+      "sizediff": 11501,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Sophie Henrot-Versillé",
+      "timestamp": "2026-10-15T15:57:44Z",
+      "sizediff": 7248,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Ilaria Ciofini",
+      "timestamp": "2026-10-14T17:59:15Z",
+      "sizediff": 8933,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Nora Dempsey",
+      "timestamp": "2026-10-13T19:08:06Z",
+      "sizediff": 12586,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Rosa María Martins da Cruz e Silva",
+      "timestamp": "2026-10-12T21:45:56Z",
+      "sizediff": 2778,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Pierre Hansen",
+      "timestamp": "2026-10-11T21:56:24Z",
+      "sizediff": 7442,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Mohamad Sawan",
+      "timestamp": "2026-10-10T23:02:09Z",
+      "sizediff": 10400,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Carl-Éric Aubin",
+      "timestamp": "2026-10-09T22:37:47Z",
+      "sizediff": 8277,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Gilles Comeau",
+      "timestamp": "2026-10-09T00:44:56Z",
+      "sizediff": 9269,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Léon Comlan Ahossi",
+      "timestamp": "2026-10-08T04:48:37Z",
+      "sizediff": 5266,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Angelo Tremblay",
+      "timestamp": "2026-10-06T23:42:00Z",
+      "sizediff": 8736,
+      "comment": "Nouvelle création #100Wikidays"
+    },
+    {
+      "wiki": "frwiki",
+      "title": "Mélissa Généreux",
+      "timestamp": "2026-10-06T13:48:28Z",
+      "sizediff": 7372,
+      "comment": "Nouvelle création #100Wikidays"
+    }
+  ]
+}
