@@ -99,7 +99,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, wikiData }) => {
                         src={VERIFIED_IDENTITY.portraitUrl}
                         alt="Portrait officiel d’Abdel KARIM (Chado07)"
                         referrerPolicy="no-referrer"
-                        className="w-full h-full object-cover object-top"
+                        className="w-full h-full object-cover object-[52%_18%]"
                       />
                     </div>
                   </div>

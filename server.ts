@@ -75,7 +75,15 @@ async function createApp() {
 
   // Serve cached Wikimedia Commons images and public assets
   if (fs.existsSync(PUBLIC_DIR)) {
-    app.use(express.static(PUBLIC_DIR));
+    app.use(
+      express.static(PUBLIC_DIR, {
+        setHeaders: (res, filePath) => {
+          if (filePath.toLowerCase().endsWith('.jfif')) {
+            res.setHeader('Content-Type', 'image/jpeg');
+          }
+        },
+      })
+    );
   }
 
   app.get('/api/health', (_req, res) => {

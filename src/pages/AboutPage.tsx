@@ -107,7 +107,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate, wikiData }) =>
               alt="Portrait d’Abdel KARIM (Chado07)"
               credit={VERIFIED_IDENTITY.portraitAttribution}
               aspectClass="aspect-[4/5]"
-              imgClassName="object-cover object-top"
+              imgClassName="object-cover object-[52%_18%]"
               className="max-w-sm mx-auto"
             />
           </div>
