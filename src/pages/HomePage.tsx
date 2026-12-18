@@ -436,7 +436,16 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, wikiData }) => {
                   <MediaFrame
                     src={pub.image}
                     alt={pub.imageAlt}
-                    aspectClass="aspect-[4/3]"
+                    aspectClass={
+                      pub.image.includes('Chado07_AWA_Fellow_2026')
+                        ? 'aspect-[16/9] md:aspect-[4/3]'
+                        : 'aspect-[4/3]'
+                    }
+                    imgClassName={
+                      pub.image.includes('Chado07_AWA_Fellow_2026')
+                        ? 'object-contain object-center bg-[#FFFFFF] p-1.5'
+                        : 'object-cover'
+                    }
                   />
                   <div className="mt-4 flex items-center gap-2 text-xs text-[#262B29]/65">
                     <span>{pub.source}</span>
